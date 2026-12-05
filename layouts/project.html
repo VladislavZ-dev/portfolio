@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ .Title }} | {{ .Site.Title }}</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <p><a href="/">&larr; Back to Home</a></p>
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.type_badge }}<p><strong>{{ . }}</strong></p>{{ end }}
+  {{ .Content }}
+</body>
+</html>
