@@ -11,6 +11,7 @@ on:
 permissions:
   contents: read
   deployments: write
+  pull-requests: read
 
 jobs:
   security-and-build:
