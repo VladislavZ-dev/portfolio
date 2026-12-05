@@ -1,0 +1,4 @@
+baseURL = "https://portfolio.vladislav-zavgorodnii.workers.dev/"
+languageCode = "en-us"
+title = "Professional Portfolio"
+disableKinds = ["taxonomy", "term"]
