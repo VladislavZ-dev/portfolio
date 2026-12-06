@@ -2,15 +2,45 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ .Title }} | {{ .Site.Title }}</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
-  </style>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="stylesheet" href="/css/portfolio-styles.css">
 </head>
-<body>
-  <p><a href="/">&larr; Back to Home</a></p>
-  <h1>{{ .Title }}</h1>
-  {{ with .Params.type_badge }}<p><strong>{{ . }}</strong></p>{{ end }}
-  {{ .Content }}
+<body class="portfolio-page-body">
+  <main class="portfolio-main-container">
+    <header class="site-top-bar">
+      <a class="site-brand-monogram" href="/">
+        <span class="site-brand-badge">VZ</span>
+        <span>{{ .Site.Title }}</span>
+      </a>
+      <a class="secondary-navigation-button" href="/">
+        <span>&larr;</span>
+        <span>Back to Home</span>
+      </a>
+    </header>
+
+    <article class="article-content-wrapper">
+      <header class="article-page-header">
+        {{ with .Params.type_badge }}
+          <div class="article-badge-row">
+            <span class="project-type-badge">{{ . }}</span>
+          </div>
+        {{ end }}
+        <h1 class="hero-main-heading">{{ .Title }}</h1>
+      </header>
+
+      <div class="markdown-content-body">
+        {{ .Content }}
+      </div>
+    </article>
+
+    <footer class="portfolio-site-footer">
+      <a class="secondary-navigation-button" href="/">
+        <span>&larr;</span>
+        <span>Back to Home</span>
+      </a>
+    </footer>
+  </main>
 </body>
 </html>
