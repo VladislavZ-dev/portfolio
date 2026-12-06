@@ -375,6 +375,13 @@
   box-shadow: 5px 5px 0px var(--color-navy-abyss);
 }
 
+.markdown-content-body img[alt="Profile Photo"] {
+  width: 220px;
+  max-width: 100%;
+  border-color: var(--color-yellow-electric);
+  box-shadow: 5px 5px 0px var(--color-yellow-electric);
+}
+
 /* ==========================================================================
    7. SINGLE ARTICLE / PROJECT HEADER & FOOTER
    ========================================================================== */

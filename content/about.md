@@ -2,7 +2,7 @@
 title: "About Me"
 ---
 
-![Vladislav Zavgorodnii](/images/profile.png)
+![Profile Photo](/images/profile.png)
 
 ## Who I Am
 
@@ -12,7 +12,6 @@ I’m a generalist by nature who thrives on understanding systems end-to-end, bo
 
 I also strongly believe that you only truly master a technical concept when you can explain it clearly to others. Because of this, a big part of what I enjoy is mentoring junior engineers, leading internal knowledge-sharing sessions (from AppSec best practices to OAuth/OIDC mechanics), and translating complex security risks into actionable steps for development teams.
 
----
 
 ## Core Technical Capabilities
 
@@ -24,13 +23,11 @@ I also strongly believe that you only truly master a technical concept when you 
 * **SIEM, Telemetry & Log Analysis:** Configuring and optimizing high-throughput log ingestion and data synthesis pipelines using the **ELK Stack** (Elasticsearch, Logstash, Kibana) to improve network visibility and threat detection.
 * **Technical Leadership & Mentorship:** Proven track record stepping up as Technical Lead, leading client scoping calls, managing stakeholders, mentoring interns and junior engineers, and fostering knowledge sharing within the cybersecurity team.
 
----
 
 ## Certifications
 
 * **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — [Verify Credential](https://learn.microsoft.com/en-us/users/vladislavzavgorodnii-2086/credentials/bbbc25c304a316c)
 
----
 
 ## Languages
 
@@ -39,7 +36,6 @@ I also strongly believe that you only truly master a technical concept when you 
 * **English:** C2, Very proficient
 * **German:** B2, Professional Working proficiency, started learning it in 2020
 
----
 
 ## Education
 
