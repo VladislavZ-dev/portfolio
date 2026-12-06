@@ -2,23 +2,56 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ .Site.Title }}</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
-    .btn { display: inline-block; padding: 0.5rem 1rem; background: #111; color: #fff; text-decoration: none; border-radius: 4px; }
-    ul { padding-left: 1.2rem; }
-  </style>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="stylesheet" href="/css/portfolio-styles.css">
 </head>
-<body>
-  <h1>{{ .Title }}</h1>
-  {{ .Content }}
-  <p><a class="btn" href="/about/">View My Profile &rarr;</a></p>
+<body class="portfolio-page-body">
+  <main class="portfolio-main-container">
+    <section class="hero-intro-section">
+      <h1 class="hero-main-heading">{{ .Title }}</h1>
+      
+      <div class="markdown-content-body">
+        {{ .Content }}
+      </div>
+      
+      <p>
+        <a class="primary-action-button" href="/about/">
+          <span>View My Full Profile</span>
+          <span class="primary-action-arrow">&rarr;</span>
+        </a>
+      </p>
+    </section>
 
-  <h2>Projects</h2>
-  <ul>
-    {{ range where .Site.RegularPages "Section" "projects" }}
-      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-    {{ end }}
-  </ul>
+    <hr class="section-divider-line">
+
+    <section class="projects-showcase-section">
+      <h2 class="section-sub-heading">Projects &amp; Case Studies</h2>
+      <p class="section-lead-paragraph">
+        Here is a selection of personal projects and sanitized enterprise security work I have built:
+      </p>
+
+      <ul class="projects-showcase-list">
+        {{ range where .Site.RegularPages "Section" "projects" }}
+          <li class="project-list-item">
+            <a class="project-entry-card-link" href="{{ .RelPermalink }}">
+              <span class="project-entry-title">{{ .Title }}</span>
+              <span class="project-entry-meta">
+                {{ with .Params.type_badge }}
+                  <span class="project-type-badge">{{ . }}</span>
+                {{ end }}
+                <span class="project-entry-arrow">&rarr;</span>
+              </span>
+            </a>
+          </li>
+        {{ end }}
+      </ul>
+    </section>
+
+    <footer class="portfolio-site-footer">
+      <span>Built with Hugo &amp; Deployed via GitHub Actions on Cloudflare</span>
+    </footer>
+  </main>
 </body>
 </html>
