@@ -12,7 +12,6 @@ I’ve always been driven by a simple curiosity: I want to understand how system
 
 Outside of pure engineering, I care a lot about making complex topics click for other people. Whether I’m leading internal tech talks on OAuth internals, building hands-on vulnerable labs for the team, or stepping in to unblock a critical project, I believe good security engineers don't hoard knowledge, they share it within the team.
 
----
 
 ## Core Technical Capabilities
 
@@ -24,13 +23,11 @@ Outside of pure engineering, I care a lot about making complex topics click for 
 - **SIEM, Telemetry & Log Analysis:** Building and tuning high-throughput log ingestion and correlation pipelines with the **ELK Stack** (**Elasticsearch, Logstash, Kibana**) to surface anomalies and improve detection visibility.
 - **Technical Leadership & Pre-Sales:** Stepping up as Technical Lead across client scoping calls, technical proposals, stakeholder alignment, and mentoring junior engineers and interns.
 
----
 
 ## Certifications
 
 - **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — [Verify Credential](https://learn.microsoft.com/en-us/users/vladislavzavgorodnii-2086/credentials/bbbc25c304a316c)
 
----
 
 ## Languages
 
@@ -39,13 +36,11 @@ Outside of pure engineering, I care a lot about making complex topics click for 
 - **English — C2 (Full Professional Fluency):** My daily working language for technical documentation, international teams, and client communication.
 - **German — B2 (Professional Working Proficiency):** Started studying from scratch in 2020 and built up through consistent self-study and practice.
 
----
 
 ## Education
 
 - **B.Sc. in Informatics Engineering** — Faculty of Sciences, University of Lisbon (FCUL) *(2022 – 2025)*
 
----
 
 ## Beyond the Terminal
 
