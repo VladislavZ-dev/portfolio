@@ -29,7 +29,7 @@ GitHub acts as the single source of truth for the entire site. Adding a new proj
 1. Create a new `.md` file inside `content/projects/` with a few frontmatter fields (`title`, `date`, `type_badge`), and write whatever I want in the body. You can actually go see this exact page in its Markdown form here: [github.com/VladislavZ-dev/portfolio/.../portfolio.md](https://github.com/VladislavZ-dev/portfolio/blob/main/content/projects/portfolio.md).
 2. If I want to include any images or videos, I drop them into the `static/` folder so they can be rendered directly from Markdown.
 3. When I'm done, I commit the new `.md` file to a branch other than `main` (I usually use `dev`). After that, I just open a Pull Request and the pipeline starts running.
-4. When the pipeline finishes, I get a live preview link to see how my portfolio looks before deploying anything to production. That way, I can double-check the layout and tweak anything to my liking.
+4. <a id="preview-step"></a>When the pipeline finishes, I get a live preview link to see how my portfolio looks before deploying anything to production. That way, I can double-check the layout and tweak anything to my liking.
 5. Once I'm satisfied with everything, I merge the Pull Request into `main`, and voilà, the portfolio is deployed straight to production (the very site you're reading right now).
 
 ## The DevSecOps CI/CD Pipeline
@@ -40,3 +40,7 @@ Here is what actually happens behind the scenes in my **GitHub Actions** pipelin
 2. **Secret Scanning with Gitleaks:** Since I'm going to be writing about real enterprise security work here (sanitized, of course), I wanted a safety net so I never accidentally leak an internal URL, token, or config. On every Pull Request and push, **Gitleaks** scans the entire Git commit history (`fetch-depth: 0`) before anything is allowed to move forward.
 3. **Building the Site:** Once Gitleaks gives the green light, Hugo compiles all the Markdown files into a minified `public/` folder and passes that output straight to the deployment step.
 4. **PR Previews & Production Deploys:** If I open a Pull Request, Wrangler uploads the build to a temporary preview URL on Cloudflare so I can click around and verify everything looks right. As soon as I merge that PR into `main`, it deploys the exact same build straight to production.
+
+Here is an example of the preview URL generated automatically by my pipeline (as mentioned in step 4 of the Content-as-Data Workflow):
+
+![Automated Pull Request Preview URL](/images/portfolio/preview_url.png)
