@@ -33,7 +33,7 @@
       </p>
 
       <ul class="projects-showcase-list">
-        {{ range where .Site.RegularPages "Section" "projects" }}
+        {{ range (where .Site.RegularPages "Section" "projects").ByDate.Reverse }}
           <li class="project-list-item">
             <a class="project-entry-card-link" href="{{ .RelPermalink }}">
               <span class="project-entry-title">{{ .Title }}</span>
