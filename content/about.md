@@ -26,6 +26,7 @@ Outside of pure engineering, I care a lot about making complex topics click for 
 
 ## Certifications
 
+- **Ping Identity Certified Professional - PingFederate** — [Verify Credential](https://cp.certmetrics.com/ping/en/public/verify/credential/eef4b64fa1f84977bbfa6d06c712b49a)
 - **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — [Verify Credential](https://learn.microsoft.com/en-us/users/vladislavzavgorodnii-2086/credentials/bbbc25c304a316c)
 
 
