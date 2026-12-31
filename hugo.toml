@@ -1,4 +1,10 @@
 baseURL = "https://portfolio.vladislav-zavgorodnii.workers.dev/"
-languageCode = "en-us"
 title = "Professional Portfolio - Vladislav Zavgorodnii"
 disableKinds = ["taxonomy", "term"]
+
+locale = 'en-us'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
